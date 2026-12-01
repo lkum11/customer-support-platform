@@ -1,0 +1,289 @@
+{
+  "run_at": "2026-11-17T14:08:08.997428+00:00",
+  "config": {
+    "embed_model": "BAAI/bge-small-en-v1.5",
+    "collection": "coffee_manual",
+    "top_k": 5,
+    "score_threshold": 0.5,
+    "golden_set": "eval/golden_set.json"
+  },
+  "summary": {
+    "total": 15,
+    "hit@3": 13,
+    "hit@5": 14,
+    "hit@3_rate": 0.867,
+    "hit@5_rate": 0.933
+  },
+  "rows": [
+    {
+      "id": 1,
+      "shape": "steps",
+      "question": "What grind setting should I use for espresso?",
+      "wanted": [
+        6
+      ],
+      "got_pages": [
+        6,
+        12,
+        11,
+        12,
+        8
+      ],
+      "top_score": 0.7888,
+      "hit@3": true,
+      "hit@5": true
+    },
+    {
+      "id": 2,
+      "shape": "table",
+      "question": "My coffee isn't hot enough. What's wrong?",
+      "wanted": [
+        15,
+        16
+      ],
+      "got_pages": [
+        15,
+        15,
+        12,
+        6,
+        14
+      ],
+      "top_score": 0.806,
+      "hit@3": true,
+      "hit@5": true
+    },
+    {
+      "id": 3,
+      "shape": "steps",
+      "question": "How do I froth milk?",
+      "wanted": [
+        8
+      ],
+      "got_pages": [
+        8,
+        13,
+        9,
+        9,
+        4
+      ],
+      "top_score": 0.7864,
+      "hit@3": true,
+      "hit@5": true
+    },
+    {
+      "id": 4,
+      "shape": "steps",
+      "question": "what is the prerequisite for making a perfect coffee?",
+      "wanted": [
+        6
+      ],
+      "got_pages": [
+        12,
+        12,
+        4,
+        6,
+        12
+      ],
+      "top_score": 0.7585,
+      "hit@3": false,
+      "hit@5": true
+    },
+    {
+      "id": 5,
+      "shape": "steps",
+      "question": "How to insert and remove Easy Serving Espresso pods",
+      "wanted": [
+        7
+      ],
+      "got_pages": [
+        7,
+        8,
+        4,
+        9,
+        10
+      ],
+      "top_score": 0.7824,
+      "hit@3": true,
+      "hit@5": true
+    },
+    {
+      "id": 6,
+      "shape": "prose",
+      "question": "What are the components for making a great cup of hot coffee",
+      "wanted": [
+        12,
+        13
+      ],
+      "got_pages": [
+        12,
+        12,
+        6,
+        4,
+        13
+      ],
+      "top_score": 0.8771,
+      "hit@3": true,
+      "hit@5": true
+    },
+    {
+      "id": 7,
+      "shape": "table",
+      "question": "No coffee is flowing from brewhead, how do i fix it?",
+      "wanted": [
+        14
+      ],
+      "got_pages": [
+        15,
+        14,
+        10,
+        4,
+        9
+      ],
+      "top_score": 0.8024,
+      "hit@3": true,
+      "hit@5": true
+    },
+    {
+      "id": 8,
+      "shape": "table",
+      "question": "My machine is making a loud and continuous pumping noise, what could be the reason?",
+      "wanted": [
+        15
+      ],
+      "got_pages": [
+        15,
+        9,
+        14,
+        8,
+        3
+      ],
+      "top_score": 0.6784,
+      "hit@3": true,
+      "hit@5": true
+    },
+    {
+      "id": 9,
+      "shape": "table",
+      "question": "Why my machine is not working?",
+      "wanted": [
+        15
+      ],
+      "got_pages": [
+        14,
+        15,
+        10,
+        9,
+        15
+      ],
+      "top_score": 0.6145,
+      "hit@3": true,
+      "hit@5": true
+    },
+    {
+      "id": 10,
+      "shape": "prose",
+      "question": "What is the recipe for Americano?",
+      "wanted": [
+        13
+      ],
+      "got_pages": [
+        13,
+        13,
+        13,
+        13,
+        13
+      ],
+      "top_score": 0.7306,
+      "hit@3": true,
+      "hit@5": true
+    },
+    {
+      "id": 11,
+      "shape": "prose",
+      "question": "How do I make a mocha?",
+      "wanted": [
+        13
+      ],
+      "got_pages": [
+        8,
+        13,
+        11,
+        6,
+        12
+      ],
+      "top_score": 0.6499,
+      "hit@3": true,
+      "hit@5": true
+    },
+    {
+      "id": 12,
+      "shape": "steps",
+      "question": "How to unblock filter while cleaning the machine?",
+      "wanted": [
+        10
+      ],
+      "got_pages": [
+        10,
+        10,
+        9,
+        4,
+        8
+      ],
+      "top_score": 0.7963,
+      "hit@3": true,
+      "hit@5": true
+    },
+    {
+      "id": 13,
+      "shape": "steps",
+      "question": "How to clean the machine after each use?",
+      "wanted": [
+        9
+      ],
+      "got_pages": [
+        9,
+        4,
+        10,
+        8,
+        11
+      ],
+      "top_score": 0.7653,
+      "hit@3": true,
+      "hit@5": true
+    },
+    {
+      "id": 14,
+      "shape": "prose",
+      "question": "What is the warranty period in the United States?",
+      "wanted": [
+        17
+      ],
+      "got_pages": [
+        17,
+        3,
+        4,
+        19,
+        3
+      ],
+      "top_score": 0.6388,
+      "hit@3": true,
+      "hit@5": true
+    },
+    {
+      "id": 15,
+      "shape": "none",
+      "question": "Can I use this machine to make tea lattes?",
+      "wanted": "none",
+      "got_pages": [
+        3,
+        13,
+        9,
+        4,
+        4
+      ],
+      "top_score": 0.6249,
+      "hit@3": false,
+      "hit@5": false
+    }
+  ]
+}

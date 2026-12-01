@@ -1,0 +1,31 @@
+# Local infrastructure for the customer-support platform.
+# Start:  docker compose up -d
+# Stop:   docker compose down
+#
+# Only Qdrant for now (RAG vector store). Postgres (checkpointer + audit +
+# payments) and Jaeger (traces) get added here in their own phases.
+
+services:
+  qdrant:
+    image: qdrant/qdrant:latest
+    container_name: cs_qdrant
+    ports:
+      - "6333:6333"   # REST API (matches QDRANT_URL in config)
+      - "6334:6334"   # gRPC
+    volumes:
+      - ./qdrant_storage:/qdrant/storage   # persist vectors across restarts
+    restart: unless-stopped
+
+
+  postgres:
+      image: postgres:16
+      container_name: cs_postgres
+      environment:
+        POSTGRES_USER: cs_user
+        POSTGRES_PASSWORD: cs_password
+        POSTGRES_DB: customer_support
+      ports:
+        - "5432:5432"
+      volumes:
+        - ./postgres_storage:/var/lib/postgresql/data   # persists data across restarts
+      restart: unless-stopped

@@ -1,0 +1,107 @@
+[
+  {
+    "id": 1,
+    "question": "What grind setting should I use for espresso?",
+    "expected_answer": "Setting 3-5 on the Dualit grinder, or a pre-ground coffee suitable for espresso machines.",
+    "source_page": 6,
+    "shape": "steps"
+  },
+  {
+    "id": 2,
+    "question": "My coffee isn't hot enough. What's wrong?",
+    "expected_answer": "The thermobloc, filter holder, or cup may not be pre-heated. Pre-heat the thermobloc, prime the machine, and warm the cup.",
+    "source_page": [15, 16],
+    "shape": "table"
+  },
+  {
+    "id": 3,
+    "question": "How do I froth milk?",
+    "expected_answer": "Set the selector to steam, attach the froth nozzle, submerge it just under the surface of cold semi-skimmed milk, turn the knob to steam, then stop and wipe the wand after.",
+    "source_page": 8,
+    "shape": "steps"
+  },
+  {
+    "id": 4,
+    "question": "what is the prerequisite for making a perfect coffee?",
+    "expected_answer": "Fill the water tank, set the power switch to ON and wait 40 seconds. Dispense a mug full of water and ensure there is no coffee in the cup filter holder.",
+    "source_page": 6,
+    "shape": "steps"
+  },
+  {
+    "id": 5,
+    "question": "How to insert and remove Easy Serving Espresso pods",
+    "expected_answer": "Place one fresh coffee pod into the ESE filter and use the tab to remove the pod",
+    "source_page": 7,
+    "shape": "steps"
+  },
+  {
+    "id": 6,
+    "question": "What are the components for making a great cup of hot coffee",
+    "expected_answer": "The right choice of coffee beans, the grind, water, dosing and tamping, steaming and the cup",
+    "source_page": [12, 13],
+    "shape": "prose"
+  },
+  {
+    "id": 7,
+    "question": "No coffee is flowing from brewhead, how do i fix it?",
+    "expected_answer": "The water tank may not be correctly seated, the showerhead and cup filter may be blocked, you may be tamping too hard, the grind may be too fine, or there may be too much coffee in the filter.",
+    "source_page": 14,
+    "shape": "table"
+  },
+  {
+    "id": 8,
+    "question": "My machine is making a loud and continuous pumping noise, what could be the reason?",
+    "expected_answer": "Water tank is not correctly seated in position or it is empty",
+    "source_page": 15,
+    "shape": "table"
+  },
+  {
+    "id": 9,
+    "question": "Why my machine is not working?",
+    "expected_answer": "Fuse may have failed.",
+    "source_page": 15,
+    "shape": "table"
+  },
+  {
+    "id": 10,
+    "question": "What is the recipe for Americano?",
+    "expected_answer": "AMERICANO style coffee is made with hot water topped with an espresso. This gives a similar strength (but different flavour) to a filter coffee machine.",
+    "source_page": 13,
+    "shape": "prose"
+  },
+  {
+    "id": 11,
+    "question": "How do I make a mocha?",
+    "expected_answer": "A mocha is a latte with chocolate added.",
+    "source_page": 13,
+    "shape": "prose"
+  },
+  {
+    "id": 12,
+    "question": "How to unblock filter while cleaning the machine?",
+    "expected_answer": "Please use the pin supplied and push through the central hole on both sides of the filter to unblock",
+    "source_page": 10,
+    "shape": "steps"
+  },
+  {
+    "id": 13,
+    "question": "How to clean the machine after each use?",
+    "expected_answer": "Before cleaning, make sure the machine is switched off, unplugged and cooled. Knock the grounds out of the filter holder over a bin, empty the drip tray, pull off the froth nozzle and wash it, wipe the wand with a damp cloth, flush the steam wand, and empty and rinse the water tank after each session.",
+    "source_page": 9,
+    "shape": "steps"
+  },
+  {
+    "id": 14,
+    "question": "What is the warranty period in the United States?",
+    "expected_answer": "Not covered. The guarantee applies only to mainland Great Britain.",
+    "source_page": 17,
+    "shape": "prose"
+  },
+  {
+    "id": 15,
+    "question": "Can I use this machine to make tea lattes?",
+    "expected_answer": "Not covered in the manual.",
+    "source_page": null,
+    "shape": "none"
+  }
+]
